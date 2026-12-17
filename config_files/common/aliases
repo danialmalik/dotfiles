@@ -89,7 +89,7 @@ alias gmc='gitmoji -c'
 ########################################
 
 # Claude Code work/personal profiles (wclaude, pclaude, claude)
-[[ -r "$HOME/dotfiles/ai-space/configs/agent-profiles.sh" ]] && source "$HOME/dotfiles/ai-space/configs/agent-profiles.sh"
+[[ -r "$HOME/work/ai-bench/config/profiles.sh" ]] && source "$HOME/work/ai-bench/config/profiles.sh"
 
 
 ######################################

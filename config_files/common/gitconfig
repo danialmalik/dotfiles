@@ -53,7 +53,7 @@
 	autoupdate = true
 
 # Work related config
-[includeIf "gitdir:~/work/roadpost/"]
+[includeIf "gitdir:~/work/ai-bench/repositories/roadpost/"]
   path = ~/dotfiles/secure_dotfiles/config_files/roadpost/gitconfig-roadpost
 [credential "https://github.com"]
 	helper = 
